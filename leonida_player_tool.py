@@ -2135,7 +2135,7 @@ class App(tk.Tk):
         about.grid(row=13, column=0, columnspan=4, sticky="ew")
         ttk.Label(about, text="Made by: Gr33k").pack(side="left")
         ttk.Button(about, text="View on GitHub", style="LibraryLink.TButton", cursor="hand2",
-                   command=lambda: webbrowser.open_new_tab("https://github.com/gr33k/Leonida-MP3-Builder")
+                   command=lambda: webbrowser.open_new_tab("https://github.com/gr33k/Leonida-Media-Builder")
                    ).pack(side="right")
         dialog.grab_set()
         self.wait_window(dialog)
@@ -4278,7 +4278,7 @@ class App(tk.Tk):
                    Path(__file__).resolve().parent / "server/Leonida.Live/bin/Release/net10.0" / name)
             if not messagebox.askyesno(
                     "Jellyfin live TV",
-                    "Leonida Live lets the PS5 tune channels directly from Jellyfin 12.2. "
+                    "Leonida Live for Jellyfin lets the PS5 tune channels directly from Jellyfin 12.2. "
                     "Install once on the server, not on the PS5.\n\n"
                     "Place the DLL in a new Leonida Live_1.0.0.0 folder inside Jellyfin’s active plugins "
                     "directory. Restart Jellyfin when idle, then use Sync TV once.\n\n"
