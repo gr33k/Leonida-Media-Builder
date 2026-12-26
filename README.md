@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assets/leonida-logo.png" alt="" width="88" height="88"><br>
+  <img src="https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/leonida-logo.png" alt="" width="88" height="88"><br>
   Leonida Media Builder
 </h1>
 
@@ -18,7 +18,7 @@
 
 | Radio Stations · queues, artwork and metadata | TV Stations · local videos, live channels and movies |
 | --- | --- |
-| [![Radio Stations in Leonida Media Builder](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-radio.png)](assets/app-radio.png) | [![TV Stations after comparing with PS5](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-tv.png)](assets/app-tv.png) |
+| [![Radio Stations in Leonida Media Builder](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-radio.png)](assets/app-radio.png) | [![TV Stations after comparing with PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-tv.png)](assets/app-tv.png) |
 
 ## Watch on PS5
 
@@ -26,10 +26,10 @@ Choose what goes on your in-game TV in **TV Stations**. Run **Sync TV** once, th
 
 | Jellyfin Live TV | Jellyfin movies and TV shows |
 | --- | --- |
-| [![National Geographic channel 621 playing in Leonida on PS5](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/national-geographic-ps5.jpg)](assets/ps5-jellyfin-live.jpg) | [![American Psycho streaming from Jellyfin on PS5](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/american-psycho-ps5.jpg)](assets/ps5-jellyfin-movie.jpg) |
+| [![National Geographic channel 621 playing in Leonida on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/ps5-jellyfin-live.jpg)](assets/ps5-jellyfin-live.jpg) | [![American Psycho streaming from Jellyfin on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/ps5-jellyfin-movie.jpg)](assets/ps5-jellyfin-movie.jpg) |
 | Select a channel to tune it on demand. Shown: **National Geographic**. Requires Jellyfin, a tuner and [Leonida Live](docs/Leonida-Live.md). | Pick movies or individual episodes under **Jellyfin → Fetch**. They stream directly from your server without a plugin. Shown: **American Psycho**. |
 | **Local videos uploaded to PS5** | **Compatibility conversion** |
-| [![Cow Tipping playing from the PS5 movies folder](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/cow-tipping-ps5.jpg)](assets/ps5-local-video.jpg) | [![Wall of Youth compatibility copy playing on PS5](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/wall-of-youth-ps5.jpg)](assets/ps5-wall-of-youth.jpg) |
+| [![Cow Tipping playing from the PS5 movies folder](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/ps5-local-video.jpg)](assets/ps5-local-video.jpg) | [![Wall of Youth compatibility copy playing on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/ps5-wall-of-youth.jpg)](assets/ps5-wall-of-youth.jpg) |
 | Add a file or a whole season, convert it and upload it over FTP. Select **All videos** to play from console storage with Jellyfin offline. Shown: **Cow Tipping**. | Right-click a video and choose **Re-encode for compatibility…** to make a separate copy. Shown: **Wall of Youth** playing after conversion. |
 
 [Full-size PS5 gallery](docs/PS5-Playback.md) · [Jellyfin setup](docs/Leonida-Live.md) · [Local video guide](docs/User-Manual.md#tv-channels)
