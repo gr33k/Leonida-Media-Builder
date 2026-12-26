@@ -43,7 +43,10 @@ def main():
     mode.add_argument("--plugin-only", action="store_true", help="Build the Jellyfin ZIP without PyInstaller")
     mode.add_argument("--release", action="store_true", help="Use GitHub asset names and stage release notes")
     parser.add_argument("--distpath", default="dist")
+    parser.add_argument("--menu-archive", type=Path, help="Include the original v0.7.1 menu ZIP in a release")
     options = parser.parse_args()
+    if options.menu_archive and not options.release:
+        parser.error("--menu-archive requires --release")
     root = Path(__file__).resolve().parents[1]
     output = Path(options.distpath).resolve()
     dll, archive = package_plugin(root, output)
@@ -73,7 +76,16 @@ def main():
         if options.release:
             exe = exe.replace(output / "Leonida.Media.Builder.exe")
             shutil.copyfile(root / "docs/Release-Notes.md", output / "Release-Notes.md")
-        write_checksums([exe, archive])
+        files = [exe, archive]
+        if options.menu_archive:
+            menu = output / "LeonidaMenu_v0.7.1.zip"
+            expected = "caae7c5712f6cf2a718ac997a325fdd674754c5ce49accae4531d84f503294b5"
+            if hashlib.sha256(options.menu_archive.read_bytes()).hexdigest() != expected:
+                raise ValueError("Unexpected Leonida Menu v0.7.1 archive checksum")
+            if options.menu_archive.resolve() != menu:
+                shutil.copyfile(options.menu_archive, menu)
+            files.append(menu)
+        write_checksums(files)
 
 
 if __name__ == "__main__":
