@@ -4,8 +4,8 @@
 </h1>
 
 <p align="center">
-  Build radio stations and TV playlists for the <strong>Leonida Mod Menu</strong> on PS5.<br>
-  Match artwork, preview your media, convert videos and sync over FTP.
+  Watch <strong>Jellyfin Live TV, movies and TV shows</strong> on the in-game TV in GTA VI on PS5.<br>
+  Upload local videos, build custom radio stations and sync them with the Leonida Mod Menu.
 </p>
 
 <p align="center">
@@ -14,9 +14,23 @@
   &nbsp;·&nbsp; <a href="docs/Release-Notes.md">v0.3.0 release notes</a>
 </p>
 
-**Version note:** This branch documents v0.3.0. If the latest release is v0.2.0, its Windows app is the earlier MP3 Builder. The download page lists the files available for each release.
+**v0.3.0 preview** · This page describes the current source. Check the [release list](https://github.com/gr33k/Leonida-MP3-Builder/releases) for available Windows builds. The older v0.2.0 download does not include these TV features.
 
-![National Geographic playing in the Leonida TV menu on PS5](assets/ps5-jellyfin-live.jpg)
+## Watch on PS5
+
+Choose what goes on your in-game TV in **TV Stations**. Run **Sync TV** once, then close the Windows builder. You can change channels and start videos from the Leonida menu.
+
+| Jellyfin Live TV | Jellyfin movies and TV shows |
+| --- | --- |
+| [![National Geographic channel 621 playing in Leonida on PS5](assets/ps5-jellyfin-live.jpg)](assets/ps5-jellyfin-live.jpg) | [![American Psycho streaming from Jellyfin on PS5](assets/ps5-jellyfin-movie.jpg)](assets/ps5-jellyfin-movie.jpg) |
+| Select a channel to tune it on demand. Shown: **National Geographic**. Requires Jellyfin, a tuner and [Leonida Live](docs/Leonida-Live.md). | Pick movies or individual episodes under **Jellyfin → Fetch**. They stream directly from your server without a plugin. Shown: **American Psycho**. |
+| **Local videos uploaded to PS5** | **Compatibility conversion** |
+| [![Cow Tipping playing from the PS5 movies folder](assets/ps5-local-video.jpg)](assets/ps5-local-video.jpg) | [![Wall of Youth compatibility copy playing on PS5](assets/ps5-wall-of-youth.jpg)](assets/ps5-wall-of-youth.jpg) |
+| Add a file or a whole season, convert it and upload it over FTP. Select **All videos** to play from console storage with Jellyfin offline. Shown: **Cow Tipping**. | Right-click a video and choose **Re-encode for compatibility…** to make a separate copy. Shown: **Wall of Youth** playing after conversion. |
+
+[Full-size PS5 gallery](docs/PS5-Playback.md) · [Jellyfin setup](docs/Leonida-Live.md) · [Local video guide](docs/User-Manual.md#tv-channels)
+
+**Keep your playlist private.** Jellyfin links on the console contain an API key. Use a dedicated, revocable key and a trusted network because FTP is unencrypted.
 
 ## Your first station library
 
