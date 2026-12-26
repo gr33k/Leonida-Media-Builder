@@ -7,5 +7,9 @@ dist/
 build-*/
 dist-*/
 *.spec
+assets/ffmpeg/ffmpeg.exe
+assets/vlc/
 .DS_Store
+server/**/bin/
+server/**/obj/
 Thumbs.db

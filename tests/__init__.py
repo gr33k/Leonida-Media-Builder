@@ -1,1 +1,1 @@
-"""Regression tests for Leonida MP3 Builder."""
+"""Regression tests for Leonida Media Builder."""

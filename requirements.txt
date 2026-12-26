@@ -1,3 +1,4 @@
-# Leonida MP3 Builder — dependencies for running the app from source.
+# Leonida Media Builder — dependencies for running the app from source.
 keyring>=25.0,<26.0
 Pillow>=10
+python-vlc==3.0.21203
