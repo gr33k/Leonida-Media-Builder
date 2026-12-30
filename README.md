@@ -13,8 +13,9 @@
   &nbsp;·&nbsp; <a href="https://github.com/gr33k/Leonida-Media-Builder/wiki/User-Manual">User manual</a>
   &nbsp;·&nbsp; <a href="docs/Release-Notes.md">v0.3.0 release notes</a>
 </p>
+<h1 align="center"></h1>
 
-**[Download v0.3.0](https://github.com/gr33k/Leonida-Media-Builder/releases/tag/v0.3.0)** · [Windows EXE](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.3.0/Leonida.Media.Builder.exe) · [Jellyfin plugin](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.3.0/Leonida.Live.v1.0.0.zip) · [Leonida Menu v0.7.1](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.3.0/LeonidaMenu_v0.7.1.zip)
+**[Download v0.3.0](https://github.com/gr33k/Leonida-Media-Builder/releases/tag/v0.3.0)** · [Windows EXE](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.3.0/Leonida.Media.Builder.exe) · [Jellyfin plugin](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.3.0/Leonida.Live.v1.0.0.zip) · [Leonida Menu v0.7.1](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.3.0/LeonidaMenu_v0.7.1.zip) · [Leonida Menu v0.8](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.3.0/LeonidaMenu_v0.8.zip)
 
 | Radio Stations · queues, artwork and metadata | TV Stations · local videos, live channels and movies |
 | --- | --- |
